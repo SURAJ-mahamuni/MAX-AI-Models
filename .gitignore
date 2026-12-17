@@ -1,0 +1,7 @@
+# Model weights are distributed as GitHub Release assets, not committed to
+# git (149,670,528 bytes exceeds GitHub's 100 MiB per-file limit).
+*.gguf
+
+# Local release-asset copy at the repository root; the canonical,
+# committed copy is manifests/max_ai_v1_candidate.json.
+/max_ai_v1_candidate.json

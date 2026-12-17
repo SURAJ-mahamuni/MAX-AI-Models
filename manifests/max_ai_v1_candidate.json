@@ -1,0 +1,14 @@
+{
+  "model": "MAX AI LFM 230M v1",
+  "filename": "MAX-AI-LFM230M-v1-Q4_K_S_IMATRIX.gguf",
+  "size_bytes": 149670528,
+  "sha256": "c36cc3e4f9fd984213d73bcd0bf24cd9c08f212dd28f729362c276af93db6642",
+  "quantization": "Q4_K_S_IMATRIX",
+  "license": "lfm1.0",
+  "context_size": 512,
+  "threads": 4,
+  "batch_size": 64,
+  "strict_holdout_accuracy": 86.6,
+  "approval_status": "PENDING_DEBUG_VALIDATION",
+  "production_enabled": false
+}
